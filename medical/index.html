@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-title-en="Medical Products — Etta Medica" data-title-ar="المنتجات الطبية — Etta Medica">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Products — Etta Medica</title>
+  <meta name="description" content="Etta Medica — medical products coming soon." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Etta Systems" />
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Etta Medica" />
+  <meta property="og:title"       content="Medical Products — Etta Medica" />
+  <meta property="og:description" content="Etta Medica — medical products coming soon." />
+  <meta property="og:url"         content="https://medical.ettasystems.com/" />
+  <meta property="og:locale"      content="en_US" />
+  <link rel="canonical" href="https://medical.ettasystems.com/" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;800&family=Poppins:wght@500;600;800&display=swap" rel="stylesheet" />
+  <!-- Served from its own subdomain, so the medical folder is self-contained:
+       it does not use the main site's styles.css or layout.js. -->
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    /* Set the language before first paint. ?lang=ar / ?lang=en overrides the saved choice. */
+    (function () {
+      var lang = new URLSearchParams(location.search).get('lang');
+      if (lang !== 'ar' && lang !== 'en') {
+        try { lang = localStorage.getItem('etta-lang'); } catch (e) {}
+      }
+      if (lang === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    })();
+  </script>
+</head>
+<body>
+
+<header class="header">
+  <a href="https://ettasystems.com/" class="logo"><img src="images/logo.png" alt="Etta Medica" width="744" height="338" /></a>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="https://ettasystems.com/index.html"    data-en="Home"     data-ar="الرئيسية">Home</a>
+    <a href="https://ettasystems.com/company.html"  data-en="Company"  data-ar="الشركة">Company</a>
+    <a href="https://ettasystems.com/products.html" data-en="Products" data-ar="المنتجات">Products</a>
+    <a href="https://ettasystems.com/services.html" data-en="Services" data-ar="الخدمات">Services</a>
+    <a href="https://ettasystems.com/partners.html" data-en="Partners" data-ar="الشركاء">Partners</a>
+    <a href="contact.html"  data-en="Contact"  data-ar="اتصل بنا">Contact</a>
+  </nav>
+
+  <div class="actions">
+    <button type="button" class="lang-btn" id="lang-btn" aria-label="Switch language">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2C12 2 8 7 8 12s4 10 4 10M12 2c0 0 4 5 4 10s-4 10-4 10M2 12h20"/></svg>
+      <span id="lang-label">AR</span>
+    </button>
+    <a href="contact.html" class="cta" data-en="Get Started" data-ar="ابدأ الآن">Get Started</a>
+    <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="main">
+  <div class="stage">
+    <!-- Operating microscope over a brain, with a heartbeat line -->
+    <svg class="art" aria-hidden="true" viewBox="0 0 1192 620" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M846 210H894L944 312H796Z" fill="#4CC789" fill-opacity=".16"></path>
+      <g transform="translate(279 292) scale(.66)">
+      <g stroke="#CFE9E8" stroke-width="12">
+      <path d="M926 236C934 262 930 288 918 314M966 266C964 286 960 302 952 318"></path>
+      <path d="M1050 222C1056 258 1010 284 968 264C952 256 944 246 942 234M982 250C1004 252 1022 246 1034 234"></path>
+      <path d="M770 232C730 226 712 190 728 160C712 124 736 88 772 80C784 44 828 26 864 38C894 10 948 10 976 36C1018 30 1056 58 1060 94C1092 116 1098 162 1074 190C1068 220 1036 234 1008 226C980 240 940 236 920 226C896 256 836 262 812 236C798 240 782 238 770 232Z"></path>
+      </g>
+      <path d="M772 80C790 90 800 106 796 126M728 160C750 152 770 158 780 174M864 38C858 62 868 80 890 88C912 96 916 116 904 132M976 36C964 56 968 76 984 88M1060 94C1036 92 1018 104 1014 126M804 206C842 206 872 188 900 174C930 160 958 160 980 172M1074 190C1052 178 1032 180 1018 194M838 112C848 132 840 150 824 160M944 118C954 132 968 136 982 132M856 226C884 224 902 212 914 200" stroke="#4CC789" stroke-width="10"></path>
+      </g>
+      <path d="M92 540H330Q352 508 374 540H408L424 560L456 424L488 602L506 540H548Q574 496 600 540H1050" stroke="#16B5A6" stroke-width="15"></path>
+      <circle cx="50" cy="540" r="36" stroke="#CFE9E8" stroke-width="13"></circle>
+      <circle cx="50" cy="540" r="13" fill="#4CC789"></circle>
+      <path d="M1130 530V112" stroke="#CFE9E8" stroke-width="22"></path>
+      <path d="M1130 112L1010 34L870 60V104" stroke="#16B5A6" stroke-width="18"></path>
+      <g fill="#12333F" stroke="#CFE9E8" stroke-width="8"><circle cx="1130" cy="112" r="20"></circle><circle cx="1010" cy="34" r="17"></circle><circle cx="870" cy="60" r="15"></circle>
+      <rect x="1086" y="330" width="88" height="112" rx="14"></rect></g>
+      <path d="M1106 362H1154M1106 386H1138" stroke="#4CC789" stroke-width="7"></path>
+      <circle cx="1150" cy="416" r="6" fill="#16B5A6"></circle>
+      <path d="M1062 576V560M1180 576V560" stroke="#16B5A6" stroke-width="20"></path>
+      <rect x="1036" y="522" width="156" height="36" rx="16" fill="#CFE9E8"></rect>
+      <path d="M836 128L788 92" stroke="#CFE9E8" stroke-width="26"></path>
+      <path d="M786 91L774 82" stroke="#4CC789" stroke-width="34" stroke-linecap="butt"></path>
+      <path d="M906 150L952 176" stroke="#CFE9E8" stroke-width="10"></path>
+      <path d="M952 176V204" stroke="#4CC789" stroke-width="16"></path>
+      <rect x="842" y="176" width="56" height="36" rx="8" fill="#16B5A6"></rect>
+      <rect x="824" y="96" width="92" height="90" rx="18" fill="#CFE9E8"></rect>
+      <circle cx="870" cy="141" r="17" stroke="#16B5A6" stroke-width="7"></circle>
+    </svg>
+    <h1 class="title">
+      <span data-lang="en">Coming <span class="teal">Soon</span></span>
+      <span data-lang="ar" class="teal">قريبًا</span>
+    </h1>
+  </div>
+</main>
+
+<script src="site.js"></script>
+</body>
+</html>

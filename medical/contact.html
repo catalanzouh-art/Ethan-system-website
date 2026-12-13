@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-title-en="Contact — Etta Medica" data-title-ar="اتصل بنا — Etta Medica">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Etta Medica</title>
+  <meta name="description" content="Contact the Etta Medica team about medical products." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Etta Systems" />
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Etta Medica" />
+  <meta property="og:title"       content="Contact — Etta Medica" />
+  <meta property="og:description" content="Contact the Etta Medica team about medical products." />
+  <meta property="og:url"         content="https://medical.ettasystems.com/contact.html" />
+  <meta property="og:locale"      content="en_US" />
+  <link rel="canonical" href="https://medical.ettasystems.com/contact.html" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;800&family=Poppins:wght@500;600;800&display=swap" rel="stylesheet" />
+  <!-- Served from its own subdomain, so the medical folder is self-contained:
+       it does not use the main site's styles.css or layout.js. -->
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    /* Set the language before first paint. ?lang=ar / ?lang=en overrides the saved choice. */
+    (function () {
+      var lang = new URLSearchParams(location.search).get('lang');
+      if (lang !== 'ar' && lang !== 'en') {
+        try { lang = localStorage.getItem('etta-lang'); } catch (e) {}
+      }
+      if (lang === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    })();
+  </script>
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo"><img src="images/logo.png" alt="Etta Medica" width="744" height="338" /></a>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="https://ettasystems.com/index.html"    data-en="Home"     data-ar="الرئيسية">Home</a>
+    <a href="https://ettasystems.com/company.html"  data-en="Company"  data-ar="الشركة">Company</a>
+    <a href="https://ettasystems.com/products.html" data-en="Products" data-ar="المنتجات">Products</a>
+    <a href="https://ettasystems.com/services.html" data-en="Services" data-ar="الخدمات">Services</a>
+    <a href="https://ettasystems.com/partners.html" data-en="Partners" data-ar="الشركاء">Partners</a>
+    <a href="contact.html" aria-current="page" data-en="Contact"  data-ar="اتصل بنا">Contact</a>
+  </nav>
+
+  <div class="actions">
+    <button type="button" class="lang-btn" id="lang-btn" aria-label="Switch language">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2C12 2 8 7 8 12s4 10 4 10M12 2c0 0 4 5 4 10s-4 10-4 10M2 12h20"/></svg>
+      <span id="lang-label">AR</span>
+    </button>
+    <a href="contact.html" class="cta" data-en="Get Started" data-ar="ابدأ الآن">Get Started</a>
+    <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="main contact">
+  <div class="contact-grid">
+
+    <div>
+      <h1>
+        <span data-en="Contact Our" data-ar="تواصل مع">Contact Our</span>
+        <span class="teal" data-en="Medical Team" data-ar="القسم الطبي">Medical Team</span>
+      </h1>
+      <svg class="pulse" aria-hidden="true" viewBox="0 0 440 72" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 44H150Q160 28 170 44H188L196 53L212 6L228 66L237 44H258Q270 24 282 44H436" stroke="#16B5A6" stroke-width="6"/>
+        <circle cx="15" cy="44" r="11" stroke="#CFE9E8" stroke-width="5"/>
+      </svg>
+      <p class="intro"
+         data-en="Questions about our medical products? Send us a message and the medical team will get back to you."
+         data-ar="هل لديك أسئلة حول منتجاتنا الطبية؟ أرسل لنا رسالة وسيتواصل معك فريق القسم الطبي.">Questions about our medical products? Send us a message and the medical team will get back to you.</p>
+
+      <ul class="details">
+        <li><a href="tel:+963996000054">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          <span><small data-en="Phone" data-ar="الهاتف">Phone</small><strong><bdi dir="ltr">+963 996000054</bdi></strong></span>
+        </a></li>
+        <li><a href="mailto:nazmi.catalan@ettasystems.com">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span><small data-en="Email" data-ar="البريد الإلكتروني">Email</small><strong><bdi dir="ltr">nazmi.catalan@ettasystems.com</bdi></strong></span>
+        </a></li>
+        <li><a href="https://maps.google.com/?q=Damascus,Syria" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-7.75 7-13a7 7 0 0 0-14 0c0 5.25 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <span><small data-en="Head Office" data-ar="المقر الرئيسي">Head Office</small><strong data-en="Al Bahsa St., Damascus — Syria" data-ar="شارع البحصة، دمشق — سوريا">Al Bahsa St., Damascus — Syria</strong></span>
+        </a></li>
+      </ul>
+    </div>
+
+    <form class="card" id="contact-form" method="post" action="send.php">
+      <h2 data-en="Send Us a Message" data-ar="أرسل لنا رسالة">Send Us a Message</h2>
+      <div class="row">
+        <div class="field">
+          <label for="name" data-en="Full Name *" data-ar="الاسم الكامل *">Full Name *</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required />
+        </div>
+        <div class="field">
+          <label for="email" data-en="Email Address *" data-ar="البريد الإلكتروني *">Email Address *</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required />
+        </div>
+        <div class="field">
+          <label for="company" data-en="Hospital / Organization" data-ar="المستشفى / المؤسسة">Hospital / Organization</label>
+          <input id="company" name="company" type="text" autocomplete="organization" maxlength="150" />
+        </div>
+        <div class="field">
+          <label for="phone" data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+        <select id="subject" name="subject">
+          <option value="products"    data-en="Medical products" data-ar="المنتجات الطبية">Medical products</option>
+          <option value="quote"       data-en="Request a quote"  data-ar="طلب عرض سعر">Request a quote</option>
+          <option value="partnership" data-en="Partnership"      data-ar="شراكة">Partnership</option>
+          <option value="other"       data-en="Other"            data-ar="أخرى">Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="message" data-en="Message *" data-ar="الرسالة *">Message *</label>
+        <textarea id="message" name="message" rows="5" maxlength="5000" required
+                  data-ph-en="How can we help you?" data-ph-ar="كيف يمكننا مساعدتك؟" placeholder="How can we help you?"></textarea>
+      </div>
+      <!-- Hidden from people; only spam bots fill it in -->
+      <div class="trap" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+      <button type="submit" class="submit" id="submit" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+
+  </div>
+</main>
+
+<script src="site.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

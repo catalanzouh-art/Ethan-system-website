@@ -14,6 +14,9 @@
     { href: 'contact.html',  en: 'Contact',  ar: 'اتصل بنا' },
   ];
 
+  /* Medical page lives on its own subdomain; ?lang keeps the visitor's language */
+  const MEDICAL_URL = 'https://medical.ettasystems.com/';
+
   /* ── DETECT ACTIVE PAGE ──────────────────────────────── */
   const currentFile = window.location.pathname.split('/').pop() || 'index.html';
 
@@ -23,7 +26,14 @@
         class="nav-link${currentFile === l.href ? ' active' : ''}"
         data-en="${l.en}"
         data-ar="${l.ar}">${l.en}</a>`
-  ).join('');
+  ).join('') + `
+    <a href="${MEDICAL_URL}" class="nav-link nav-medical" id="nav-medical">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M2 12h5l3-8 4 16 3-8h5" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span data-en="Medical" data-ar="القسم الطبي">Medical</span>
+    </a>`;
 
   const NAVBAR_HTML = `
 <header class="navbar" id="navbar">
@@ -175,6 +185,11 @@
   ═══════════════════════════════════════════════════════ */
   let currentLang = localStorage.getItem('etta-lang') || 'en';
 
+  function updateMedicalLink(lang) {
+    document.getElementById('nav-medical').href = MEDICAL_URL + '?lang=' + lang;
+  }
+  updateMedicalLink(currentLang);
+
   function applyLang(lang) {
     currentLang = lang;
     const isAr = lang === 'ar';
@@ -191,6 +206,8 @@
     document.querySelectorAll('select option[data-en][data-ar]').forEach(opt => {
       opt.textContent = isAr ? opt.dataset.ar : opt.dataset.en;
     });
+
+    updateMedicalLink(lang);
 
     localStorage.setItem('etta-lang', lang);
     document.dispatchEvent(new CustomEvent('langchange', { detail: { lang, isAr } }));
