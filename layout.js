@@ -6,7 +6,7 @@
 
   /* ── NAV LINKS ────────────────────────────────────────── */
   const NAV_LINKS = [
-    { href: 'index.html',    en: 'Home',     ar: 'الرئيسية' },
+    { href: 'automation.html', en: 'Home',     ar: 'الرئيسية' },
     { href: 'company.html',  en: 'Company',  ar: 'الشركة'   },
     { href: 'products.html', en: 'Products', ar: 'المنتجات' },
     { href: 'services.html', en: 'Services', ar: 'الخدمات'  },
@@ -14,11 +14,8 @@
     { href: 'contact.html',  en: 'Contact',  ar: 'اتصل بنا' },
   ];
 
-  /* Medical page lives on its own subdomain; ?lang keeps the visitor's language */
-  const MEDICAL_URL = 'https://medical.ettasystems.com/';
-
   /* ── DETECT ACTIVE PAGE ──────────────────────────────── */
-  const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+  const currentFile = window.location.pathname.split('/').pop() || 'automation.html';
 
   /* ── BUILD NAVBAR ────────────────────────────────────── */
   const navLinksHTML = NAV_LINKS.map(l =>
@@ -26,14 +23,7 @@
         class="nav-link${currentFile === l.href ? ' active' : ''}"
         data-en="${l.en}"
         data-ar="${l.ar}">${l.en}</a>`
-  ).join('') + `
-    <a href="${MEDICAL_URL}" class="nav-link nav-medical" id="nav-medical">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M2 12h5l3-8 4 16 3-8h5" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span data-en="Medical" data-ar="القسم الطبي">Medical</span>
-    </a>`;
+  ).join('');
 
   const NAVBAR_HTML = `
 <header class="navbar" id="navbar">
@@ -97,7 +87,7 @@
         <div class="footer-links-col">
           <h4 data-en="Company" data-ar="الشركة">Company</h4>
           <ul>
-            <li><a href="index.html"    data-en="Home"     data-ar="الرئيسية">Home</a></li>
+            <li><a href="automation.html" data-en="Home"     data-ar="الرئيسية">Home</a></li>
             <li><a href="company.html"  data-en="About Us" data-ar="من نحن">About Us</a></li>
             <li><a href="products.html" data-en="Products" data-ar="المنتجات">Products</a></li>
             <li><a href="services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
@@ -185,11 +175,6 @@
   ═══════════════════════════════════════════════════════ */
   let currentLang = localStorage.getItem('etta-lang') || 'en';
 
-  function updateMedicalLink(lang) {
-    document.getElementById('nav-medical').href = MEDICAL_URL + '?lang=' + lang;
-  }
-  updateMedicalLink(currentLang);
-
   function applyLang(lang) {
     currentLang = lang;
     const isAr = lang === 'ar';
@@ -206,8 +191,6 @@
     document.querySelectorAll('select option[data-en][data-ar]').forEach(opt => {
       opt.textContent = isAr ? opt.dataset.ar : opt.dataset.en;
     });
-
-    updateMedicalLink(lang);
 
     localStorage.setItem('etta-lang', lang);
     document.dispatchEvent(new CustomEvent('langchange', { detail: { lang, isAr } }));

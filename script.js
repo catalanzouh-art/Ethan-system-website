@@ -107,7 +107,7 @@ document.addEventListener('langchange', ({ detail: { lang } }) => {
   });
 });
 
-/* ─── HOME INDUSTRY CHIPS (index.html) ──────────────────── */
+/* ─── HOME INDUSTRY CHIPS (automation.html) ──────────────────── */
 (function initHomeChips() {
   const chips = document.querySelectorAll('.hpc-chip[data-industry]');
   const label = document.getElementById('hpc-chart-label');
@@ -236,7 +236,7 @@ document.addEventListener('langchange', ({ detail: { lang } }) => {
   }
 })();
 
-/* ─── COUNTER ANIMATION (index.html stats) ─────────────── */
+/* ─── COUNTER ANIMATION (automation.html stats) ─────────────── */
 (function initCounters() {
   const statObs = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -266,7 +266,7 @@ document.addEventListener('langchange', ({ detail: { lang } }) => {
   document.querySelectorAll('.stat-item').forEach(el => statObs.observe(el));
 })();
 
-/* ─── VISIT COUNTER (index.html) ────────────────────────── */
+/* ─── VISIT COUNTER (automation.html) ────────────────────────── */
 (function initVisitCounter() {
   const el = document.getElementById('visit-counter');
   if (!el) return;
