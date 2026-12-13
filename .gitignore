@@ -1,2 +1,4 @@
 .env
 backend/node_modules/
+# Visit total, written on the server: must survive deployments
+visits.txt

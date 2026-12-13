@@ -274,7 +274,7 @@ document.addEventListener('langchange', ({ detail: { lang } }) => {
   const alreadyCounted = sessionStorage.getItem('etta_visit_counted');
   const method = alreadyCounted ? 'GET' : 'POST';
 
-  fetch('https://ettasystems.com/counter.php', { method })
+  fetch('site-info.php', { method })
     .then(r => r.json())
     .then(data => {
       if (!alreadyCounted) sessionStorage.setItem('etta_visit_counted', '1');

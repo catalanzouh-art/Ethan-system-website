@@ -11,6 +11,9 @@ if (file_exists($file)) {
     $count = (int)file_get_contents($file);
 }
 
+/* The total was 580 before a deployment deleted visits.txt: never go below it. */
+$count = max($count, 580);
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $count++;
     file_put_contents($file, $count, LOCK_EX);
