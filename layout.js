@@ -30,8 +30,8 @@
   <div class="container nav-inner">
 
     <a href="index.html" class="logo">
-      <img src="images/logo.png" alt="Etta Systems" class="logo-img logo-img-white" />
-      <img src="images/logo.png" alt="Etta Systems" class="logo-img logo-img-dark"  />
+      <img src="images/logo-automation.png" alt="Etta Automation" class="logo-img logo-img-white" />
+      <img src="images/logo-automation.png" alt="Etta Automation" class="logo-img logo-img-dark"  />
     </a>
 
     <div class="nav-actions">
@@ -67,7 +67,7 @@
         <!-- Brand column -->
         <div class="footer-brand-col">
           <a href="index.html" class="footer-logo-link">
-            <img src="images/logo.png" alt="Etta Systems" class="logo-img-footer" />
+            <img src="images/logo-automation.png" alt="Etta Automation" class="logo-img-footer" />
           </a>
           <p class="footer-desc"
              data-en="Trusted industrial technology partner since 1999 — delivering world-class control systems, pharmaceutical equipment and expert consultancies across the MENA region."
